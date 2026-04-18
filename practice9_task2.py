@@ -1,0 +1,11 @@
+from PIL import Image
+img = Image.open('D:/seal.jpg')
+small = img.reduce(3)
+small.show()
+small.save('D:/seal_small.jpg')
+mirror = img.transpose(Image.FLIP_LEFT_RIGHT)
+mirror.show()
+mirror.save('D:/seal_mirror.jpg')
+upside = img.transpose(Image.FLIP_TOP_BOTTOM)
+upside.show()
+upside.save('D:/seal_upside.jpg')
